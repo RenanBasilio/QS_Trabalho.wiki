@@ -27,6 +27,8 @@ O software deve possibilitar a descrição de regras de inscrição, critérios 
 ### 2.6 Inscrição de Aluno em Disciplina
 O software deve ser capaz de realizar a inscrição de um aluno em uma disciplina. Essa inscrição deve ocorrer em 3 etapas:
 * O aluno faz o pedido de sua inscrição na disciplina. O pedido vai para o processo de aprovação.
-* Caso o aluno não possa cursar a disciplina (falta requisito, etc.) o sistema deve recusar sua inscrição automaticamente e o aluno notificado da falha.
-* Caso a inscrição passe nos critérios de aprovação automática, esta deve ser aceita automaticamente e o aluno e professores responsáveis notificados da inscrição.
-* Caso a inscrição passe nos critérios de veto mais não nos de aprovação automática, a inscrição deve ser repassada ao professor responsável para que este aceite ou recuse esta.
+* O pedido passa pelo processo de aprovação.
+    * Caso o aluno não possa cursar a disciplina (falta requisito, etc.) o sistema deve recusar sua inscrição automaticamente e o aluno notificado da falha.
+    * Caso a inscrição passe nos critérios de aprovação automática, esta deve ser aceita automaticamente e o aluno e professores responsáveis notificados da inscrição.
+    * Caso a inscrição passe nos critérios de veto mais não nos de aprovação automática, a inscrição deve ser repassada ao professor responsável para que este aceite ou recuse esta.
+* O resultado é informado ao aluno e professor responsável.
