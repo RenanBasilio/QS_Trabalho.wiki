@@ -1,3 +1,4 @@
+# Trabalho de Qualidade de Software - Diciplinas
 Este repositório contém o trabalho realizado pelo Grupo 1 para a disciplina **Qualidade de Software (COS482)**, ministrada pelo professor Toacy Oliveira, no período de 2017.2 da UFRJ.
 
 Alunos: Lucas Gomes, Renan Basilio, Silvia Caroline e Vinícius Alves
