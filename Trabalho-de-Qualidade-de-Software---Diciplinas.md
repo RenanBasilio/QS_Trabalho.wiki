@@ -2,7 +2,7 @@ Este repositório contém o trabalho realizado pelo Grupo 1 para a disciplina **
 
 Alunos: Lucas Gomes, Renan Basilio, Silvia Caroline e Vinícius Alves
 
-## O Trabalho
+## Temática
 O tema proposto para o trabalho é um sistema que permita a gerência de disciplinas de um programa de pós graduação. Tal gerência envolve desde o cadastro da disciplina no sistema até a inscrição de alunos na mesma e posterior atribuição de notas aos mesmos pelo professor responsável.
 
 ## Tecnologia
