@@ -7,7 +7,7 @@ Este é o documento de visão referente ao projeto de Gerência de Disciplinas. 
 # 1. Posicionamento
 ### 1.1 Oportunidade de Negócio
 O sistema produzido deverá ser volátil o suficiente para que possa ser adaptado para utilização por outras instituições educacionais, de modo que seria viável a comercialização posterior deste a entidades interessadas.
-### 1.2 Problem Statement
+### 1.2 Descrição do Problema
 Este projeto representa uma oportunidade de simplificar o processo de administração de disciplinas de forma que este se torne mais automático (e por consequência mais ágil) de forma a permitir a todos os atores envolvidos, sejam estes professores, alunos ou funcionários administrativos, economia de tempo e energia que poderá ser direcionada a um aumento de produtividade.
 # 2. Funcionalidades do Produto
 ### 2.1 Cadastro de Disciplinas
