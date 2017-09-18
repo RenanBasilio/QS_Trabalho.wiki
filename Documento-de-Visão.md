@@ -11,15 +11,15 @@ O sistema produzido deverá ser volátil o suficiente para que possa ser adaptad
 Este projeto representa uma oportunidade de simplificar o processo de administração de disciplinas de forma que este se torne mais automático (e por consequência mais ágil) de forma a permitir a todos os atores envolvidos, sejam estes professores, alunos ou funcionários administrativos, economia de tempo e energia que poderá ser direcionada a um aumento de produtividade.
 # 2. Funcionalidades do Produto
 ### 2.1 Cadastro de Disciplinas
-A funcionalidade mais básica deste projeto é o cadastro de disciplinas no sistema, pois a disciplina cadastrada será utilizada por todas as demais funcionalidades. O cadastro de disciplinas consiste na definição da disciplina de uma forma que possa ser interpretada pelo software, além como outras entidades periféricas a esta, como o local e hora onde esta será lecionada.
+A funcionalidade mais básica deste projeto é o cadastro de disciplinas no sistema, pois a disciplina cadastrada será utilizada por todas as demais funcionalidades. O cadastro de disciplinas consiste na definição da disciplina de uma forma que possa ser interpretada pelo software, além de outras características relacionadas a esta, como o local e hora onde será lecionada.
 ### 2.2 Atribuição de Professores para Disciplinas
-O software deve ser capaz de associar disciplinas aos professores responsáveis pelas mesmas. O professor associado a uma disciplina deve ser ter a habilidade de alterar certos atributos relacionados à disciplina, tais como as notas dos alunos inscritos.
+O software deve ser capaz de associar disciplinas aos professores responsáveis pelas mesmas. O professor associado a uma disciplina deve ter a habilidade de alterar certos atributos relacionados à disciplina, como as notas dos alunos inscritos.
 ### 2.3 Gerência de Colisões para Disciplinas
 O software deve ser capaz de detectar colisões entre disciplinas cadastradas como ocorrendo em um mesmo local ou sendo ministradas por um mesmo professor em um mesmo horário, alertando um responsável caso o mesmo ocorra.
 ### 2.4 Visualização das Disciplinas Oferecidas
 O software deve possibilitar aos envolvidos visualizar as disciplinas relacionadas aos mesmos;
-* Alunos devem poder visualizar disciplinas oferecidas nas quais os mesmos podem se inscrever.
-* Professores devem poder visualizar disciplinas que os mesmos estarão lecionando no período.
+* Alunos devem poder visualizar disciplinas oferecidas nas quais podem se inscrever.
+* Professores devem poder visualizar disciplinas que lecionarão no período.
 * Todos devem ter acesso a uma visualização de todas as disciplinas oferecidas.
 Além disso, certas funcionalidades de busca devem estar disponíveis a fim de permitir a usuários encontrar disciplinas a partir de informações básicas sobre estas.
 ### 2.5 Gerência de Critérios de Inscrição em Disciplina
@@ -31,4 +31,4 @@ O software deve ser capaz de realizar a inscrição de um aluno em uma disciplin
     * Caso o aluno não possa cursar a disciplina (falta requisito, etc.) o sistema deve recusar sua inscrição automaticamente e o aluno notificado da falha.
     * Caso a inscrição passe nos critérios de aprovação automática, esta deve ser aceita automaticamente e o aluno e professores responsáveis notificados da inscrição.
     * Caso a inscrição passe nos critérios de veto mais não nos de aprovação automática, a inscrição deve ser repassada ao professor responsável para que este aceite ou recuse esta.
-* O resultado é informado ao aluno e professor responsável.
+* O resultado é informado ao aluno e ao professor responsável.
