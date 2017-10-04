@@ -17,7 +17,7 @@
 **Documentos**
 
 * [[Documento de Visão|Documento-de-Visão]]
-* [[Documento de Visão|Documento-de-Requisitos]]
+* [[Documento de Requisitos|Documento-de-Requisitos]]
 
 **Documentos de Entrevista**
 
