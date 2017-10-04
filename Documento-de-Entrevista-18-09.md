@@ -1,9 +1,8 @@
----
-title: Documento de Entrevista
----
+# Documento de Entrevista
 
-Informações da Reunião
-======================
+
+## Informações da Reunião
+
 
 Grupo de Desenvolvimento: Grupo 1 (Disciplina)
 
@@ -13,8 +12,7 @@ Horário: 10h-12h
 
 Cliente Consultado: André Brito
 
-Participantes
-=============
+## Participantes
 
 -   Lucas de Carvalho Gomes: Desenvolvedor
 
@@ -24,8 +22,7 @@ Participantes
 
 -   André Brito: *Stakeholder*
 
-Notas da Reunião
-================
+## Notas da Reunião
 
 A reunião teve o intuito de discutir os requisitos e regras de negócio
 do sistema, uma vez que a equipe já havia elaborado uma versão inicial
@@ -67,8 +64,7 @@ do Documento de Requisitos. Abaixo, estão as informações obtidas com o
 -   Alunos que já foram aprovados em uma disciplina não podem cursá-la
     novamente.
 
-Ações Futuras
-=============
+## Ações Futuras
 
 Devem ser criadas regras de negócio no Documento de Requisitos que
 estabeleçam o formato do código de uma disciplina, a relação entre
