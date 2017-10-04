@@ -1,6 +1,6 @@
 Este é o documento de visão referente ao projeto de Gerência de Disciplinas. O objetivo deste documento é definir as principais necessidades do projeto a ser desenvolvido do ponto de vista dos stakeholders em termos de funcionalidade. Contendo uma definição básica dos requisitos centrais, este define uma base contratual para os requisitos técnicos.
 
-#### Table of Contents
+#### Conteúdo
 [Posicionamento](#1-posicionamento)  
 [Funcionalidades do Produto](#2-funcionalidades-do-produto)
 
