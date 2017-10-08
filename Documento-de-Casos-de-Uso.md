@@ -1,20 +1,12 @@
-**Universidade Federal do Rio de Janeiro**
+# Documento de Casos de Uso
 
-**COS482 - Qualidade de Software**
+1 **Diagrama de Casos de Uso**
 
-**Projeto: Gerência de Disciplinas    **
+![image alt text](image_0.png)
 
-**Documento de Casos de Uso**
+2 **Descrição de Casos de Uso**
 
-**Grupo 1**
-
-1. **Diagrama de Casos de Uso**
-
-![image alt text](image_0.png)
-
-2. **Descrição de Casos de Uso**
-
-    1. **Caso de Uso UC01 – Cadastro de Disciplina**
+    1. Caso de Uso UC01 – Cadastro de Disciplina
 
 <table>
   <tr>
@@ -32,13 +24,16 @@
   <tr>
     <td>Fluxo Principal</td>
     <td>
-Secretaria acessa a página de gerência de disciplinas
-Secretaria solicita o cadastro de uma nova disciplina
-Sistema exibe campos em branco para preenchimento
-Secretaria preenche campos com informações da disciplina que pretende cadastrar
-Secretaria confirma o cadastro
-Sistema exibe mensagem de confirmação de cadastro 
-Sistema retorna a página de gerência de disciplinas</td>
+    <ol>
+<li>Secretaria acessa a página de gerência de disciplinas</li>
+<li>Secretaria solicita o cadastro de uma nova disciplina</li>
+<li>Sistema exibe campos em branco para preenchimento</li>
+<li>Secretaria preenche campos com informações da disciplina que pretende cadastrar</li>
+<li>Secretaria confirma o cadastro</li>
+<li>Sistema exibe mensagem de confirmação de cadastro </li>
+<li>Sistema retorna a página de gerência de disciplinas</li>
+</ol>
+</td>
   </tr>
   <tr>
     <td>Fluxos Alternativos</td>
@@ -46,9 +41,9 @@ Sistema retorna a página de gerência de disciplinas</td>
   </tr>
   <tr>
     <td>Fluxo de Exceção</td>
-    <td>E1 - <Campos(s) obrigatório(s) deixados em branco>
-Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido
-Volta ao estágio 4 do fluxo principal
+    <td>E1 - Campos(s) obrigatório(s) deixados em branco<ol>
+<li>Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido</li>
+<li>Volta ao estágio 4 do fluxo principal</li></ol>
 </td>
   </tr>
   <tr>
@@ -58,7 +53,7 @@ Volta ao estágio 4 do fluxo principal
 </table>
 
 
-    2. **Caso de Uso UC02 – Edição de Disciplina**
+    2. Caso de Uso UC02 – Edição de Disciplina
 
 <table>
   <tr>
@@ -75,15 +70,15 @@ Volta ao estágio 4 do fluxo principal
   </tr>
   <tr>
     <td>Fluxo Principal</td>
-    <td>
-Secretaria acessa a página de gerência de disciplinas
-Secretaria solicita a edição de uma disciplina cadastrada
-Sistema exibe campos com dados para preenchimento
-Secretaria altera campos que pretende alterar
-Secretaria confirma o edição
-Sistema exibe mensagem de confirmação de edição
-Sistema retorna a página de gerência de disciplinas
-</td>
+    <td><ol>
+<li>Secretaria acessa a página de gerência de disciplinas</li>
+<li>Secretaria solicita a edição de uma disciplina cadastrada</li>
+<li>Sistema exibe campos com dados para preenchimento</li>
+<li>Secretaria altera campos que pretende alterar</li>
+<li>Secretaria confirma o edição</li>
+<li>Sistema exibe mensagem de confirmação de edição</li>
+<li>Sistema retorna a página de gerência de disciplinas</li>
+</ol></td>
   </tr>
   <tr>
     <td>Fluxos Alternativos</td>
@@ -91,9 +86,9 @@ Sistema retorna a página de gerência de disciplinas
   </tr>
   <tr>
     <td>Fluxo de Exceção</td>
-    <td>E1 - <Campos(s) obrigatório(s) deixados em branco>
-Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido
-Retorna ao estágio 4 do fluxo principal
+    <td>E1 - Campos(s) obrigatório(s) deixados em branco<ol>
+<li>Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido</li>
+<li>Retorna ao estágio 4 do fluxo principal</li></ol>
 </td>
   </tr>
   <tr>
@@ -103,7 +98,7 @@ Retorna ao estágio 4 do fluxo principal
 </table>
 
 
-    3. **Caso de Uso UC03 – Deleção de Disciplina**
+    3. Caso de Uso UC03 – Deleção de Disciplina
 
 <table>
   <tr>
@@ -120,19 +115,19 @@ Retorna ao estágio 4 do fluxo principal
   </tr>
   <tr>
     <td>Fluxo Principal</td>
-    <td>
-Secretaria acessa a página de gerência de disciplinas
-Secretaria solicita a deleção de uma disciplina cadastrada
-Sistema solicita confirmação da deleção
-Secretaria confirma a deleção [A1]
-Sistema exibe mensagem de confirmação de deleção
-Sistema retorna a página de gerência de disciplinas
-</td>
+    <td><ol>
+<li>Secretaria acessa a página de gerência de disciplinas</li>
+<li>Secretaria solicita a deleção de uma disciplina cadastrada</li>
+<li>Sistema solicita confirmação da deleção</li>
+<li>Secretaria confirma a deleção [A1]</li>
+<li>Sistema exibe mensagem de confirmação de deleção</li>
+<li>Sistema retorna a página de gerência de disciplinas</li>
+</ol></td>
   </tr>
   <tr>
     <td>Fluxos Alternativos</td>
-    <td>A1 - <Secretaria não confirma a deleção>
-Segue para o estágio 6 do fluxo principal</td>
+    <td>A1 - Secretaria não confirma a deleção
+<ol><li>Segue para o estágio 6 do fluxo principal</li></ol></td>
   </tr>
   <tr>
     <td>Fluxo de Exceção</td>
@@ -145,7 +140,7 @@ Segue para o estágio 6 do fluxo principal</td>
 </table>
 
 
-    4. **Caso de Uso UC04 – Cadastro de Turma**
+    4. Caso de Uso UC04 – Cadastro de Turma
 
 <table>
   <tr>
@@ -162,14 +157,14 @@ Segue para o estágio 6 do fluxo principal</td>
   </tr>
   <tr>
     <td>Fluxo Principal</td>
-    <td>
-Secretaria acessa a página de gerência de turmas
-Secretaria solicita o cadastro de uma nova turma
-Sistema exibe campos em branco para preenchimento
-Secretaria preenche campos com informações da disciplina que pretende cadastrar
-Secretaria confirma o cadastro
-Sistema exibe mensagem de confirmação de cadastro 
-Sistema retorna a página de gerência de turmas
+    <td><ol>
+<li>Secretaria acessa a página de gerência de turmas</li>
+<li>Secretaria solicita o cadastro de uma nova turma</li>
+<li>Sistema exibe campos em branco para preenchimento</li>
+<li>Secretaria preenche campos com informações da disciplina que pretende cadastrar</li>
+<li>Secretaria confirma o cadastro</li>
+<li>Sistema exibe mensagem de confirmação de cadastro </li>
+<li>Sistema retorna a página de gerência de turmas</li></ol>
 </td>
   </tr>
   <tr>
@@ -178,9 +173,9 @@ Sistema retorna a página de gerência de turmas
   </tr>
   <tr>
     <td>Fluxo de Exceção</td>
-    <td>E1 - <Campos(s) obrigatório(s) deixados em branco>
-Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido
-Retorna ao estágio 4 do fluxo principal
+    <td>E1 - Campos(s) obrigatório(s) deixados em branco<ol>
+<li>Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido</li>
+<li>Retorna ao estágio 4 do fluxo principal</li></ol>
 </td>
   </tr>
   <tr>
@@ -190,7 +185,7 @@ Retorna ao estágio 4 do fluxo principal
 </table>
 
 
-    5. **Caso de Uso UC05 – Edição de Turma**
+    5. Caso de Uso UC05 – Edição de Turma
 
 <table>
   <tr>
@@ -207,15 +202,15 @@ Retorna ao estágio 4 do fluxo principal
   </tr>
   <tr>
     <td>Fluxo Principal</td>
-    <td>
-Secretaria acessa a página de gerência de turmas
-Secretaria solicita a edição de uma turma cadastrada
-Sistema exibe campos com dados para preenchimento
-Secretaria altera campos que pretende alterar
-Secretaria confirma o edição
-Sistema exibe mensagem de confirmação de edição
-Sistema retorna a página de gerência de turmas
-</td>
+    <td><ol>
+<li>Secretaria acessa a página de gerência de turmas</li>
+<li>Secretaria solicita a edição de uma turma cadastrada</li>
+<li>Sistema exibe campos com dados para preenchimento</li>
+<li>Secretaria altera campos que pretende alterar</li>
+<li>Secretaria confirma o edição</li>
+<li>Sistema exibe mensagem de confirmação de edição</li>
+<li>Sistema retorna a página de gerência de turmas</li>
+</ol></td>
   </tr>
   <tr>
     <td>Fluxos Alternativos</td>
@@ -223,9 +218,9 @@ Sistema retorna a página de gerência de turmas
   </tr>
   <tr>
     <td>Fluxo de Exceção</td>
-    <td>E1 - <Campos(s) obrigatório(s) deixados em branco>
-Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido
-Volta ao estágio 4 do fluxo principal
+    <td>E1 - Campos(s) obrigatório(s) deixados em branco
+<ol><li>Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido</li>
+<li>Volta ao estágio 4 do fluxo principal</li></ol>
 </td>
   </tr>
   <tr>
@@ -235,7 +230,7 @@ Volta ao estágio 4 do fluxo principal
 </table>
 
 
-    6. **Caso de Uso UC06 – Deleção de Disciplina**
+    6. Caso de Uso UC06 – Deleção de Disciplina
 
 <table>
   <tr>
@@ -252,20 +247,20 @@ Volta ao estágio 4 do fluxo principal
   </tr>
   <tr>
     <td>Fluxo Principal</td>
-    <td>
-Secretaria acessa a página de gerência de turmas
-Secretaria solicita a deleção de uma turma cadastrada
-Sistema solicita confirmação da deleção
-Secretaria confirma a deleção [A1]
-Sistema exibe mensagem de confirmação de deleção
-Sistema retorna a página de gerência de turmas
-</td>
+    <td><ol>
+<li>Secretaria acessa a página de gerência de turmas</li>
+<li>Secretaria solicita a deleção de uma turma cadastrada</li>
+<li>Sistema solicita confirmação da deleção</li>
+<li>Secretaria confirma a deleção [A1]</li>
+<li>Sistema exibe mensagem de confirmação de deleção</li>
+<li>Sistema retorna a página de gerência de turmas</li>
+</ol></td>
   </tr>
   <tr>
     <td>Fluxos Alternativos</td>
-    <td>A1 - <Secretaria não confirma a deleção>
-Segue para o estágio 6 do fluxo principal</td>
-  </tr>
+    <td>A1 - Secretaria não confirma a deleção<ol>
+<li>Segue para o estágio 6 do fluxo principal</li></td>
+  </ol></tr>
   <tr>
     <td>Fluxo de Exceção</td>
     <td></td>
@@ -277,7 +272,7 @@ Segue para o estágio 6 do fluxo principal</td>
 </table>
 
 
-    7. **Caso de Uso UC07 – Cadastro de Nota**
+    7. Caso de Uso UC07 – Cadastro de Nota
 
 <table>
   <tr>
@@ -294,15 +289,15 @@ Segue para o estágio 6 do fluxo principal</td>
   </tr>
   <tr>
     <td>Fluxo Principal</td>
-    <td>
-Professor acessa a página de gerência de notas
-Professor solicita o cadastro de uma nova nota
-Sistema exibe campos para preenchimento
-Professor preenche campos com informações da nota que pretende cadastrar
-Professor confirma o cadastro
-Sistema exibe mensagem de confirmação de cadastro 
-Sistema retorna a página de gerência de notas
-</td>
+    <td><ol>
+<li>Professor acessa a página de gerência de notas</li>
+<li>Professor solicita o cadastro de uma nova nota</li>
+<li>Sistema exibe campos para preenchimento</li>
+<li>Professor preenche campos com informações da nota que pretende cadastrar</li>
+<li>Professor confirma o cadastro</li>
+<li>Sistema exibe mensagem de confirmação de cadastro </li>
+<li>Sistema retorna a página de gerência de notas</li>
+</ol></td>
   </tr>
   <tr>
     <td>Fluxos Alternativos</td>
@@ -310,9 +305,9 @@ Sistema retorna a página de gerência de notas
   </tr>
   <tr>
     <td>Fluxo de Exceção</td>
-    <td>E1 - <Campos(s) obrigatório(s) deixados em branco>
-Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido
-Retorna ao estágio 4 do fluxo principal
+    <td>E1 - Campos(s) obrigatório(s) deixados em branco<ol>
+<li>Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido</li>
+<li>Retorna ao estágio 4 do fluxo principal</li></ol>
 </td>
   </tr>
   <tr>
@@ -322,7 +317,7 @@ Retorna ao estágio 4 do fluxo principal
 </table>
 
 
-    8. **Caso de Uso UC08 – Edição de Nota**
+    8. Caso de Uso UC08 – Edição de Nota
 
 <table>
   <tr>
@@ -339,15 +334,15 @@ Retorna ao estágio 4 do fluxo principal
   </tr>
   <tr>
     <td>Fluxo Principal</td>
-    <td>
-Professor acessa a página de gerência de notas
-Professor solicita a edição de uma nota cadastrada
-Sistema exibe campos com dados para preenchimento
-Professor altera campos que pretende alterar
-Professor confirma o edição
-Sistema exibe mensagem de confirmação de edição
-Sistema retorna a página de gerência de notas
-</td>
+    <td><ol>
+<li>Professor acessa a página de gerência de notas</li>
+<li>Professor solicita a edição de uma nota cadastrada</li>
+<li>Sistema exibe campos com dados para preenchimento</li>
+<li>Professor altera campos que pretende alterar</li>
+<li>Professor confirma o edição</li>
+<li>Sistema exibe mensagem de confirmação de edição</li>
+<li>Sistema retorna a página de gerência de notas</li>
+</ol></td>
   </tr>
   <tr>
     <td>Fluxos Alternativos</td>
@@ -355,9 +350,9 @@ Sistema retorna a página de gerência de notas
   </tr>
   <tr>
     <td>Fluxo de Exceção</td>
-    <td>E1 - <Campos(s) obrigatório(s) deixados em branco>
-Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido
-Volta ao estágio 4 do fluxo principal
+    <td>E1 - Campos(s) obrigatório(s) deixados em branco<ol>
+<li>Sistema exibe uma mensagem de alerta ao usuário e sinaliza o campo não preenchido</li>
+<li>Volta ao estágio 4 do fluxo principal</li></ol>
 </td>
   </tr>
   <tr>
@@ -367,7 +362,7 @@ Volta ao estágio 4 do fluxo principal
 </table>
 
 
-    9. **Caso de Uso UC09 – Solicitação de inscrição em turma**
+    9. Caso de Uso UC09 – Solicitação de inscrição em turma
 
 <table>
   <tr>
@@ -384,20 +379,20 @@ Volta ao estágio 4 do fluxo principal
   </tr>
   <tr>
     <td>Fluxo Principal</td>
-    <td>
-Aluno acessa a página de gerência de inscrições
-Sistema exibe turmas nas quais o aluno pode se cadastrar
-Aluno solicita a inscrição em uma turma cadastrada
-Sistema solicita confirmação de inscrição
-Aluno confirma a solicitação [A1]
-Sistema exibe mensagem de confirmação de solicitação
-Sistema retorna a página de gerência de inscrições
-</td>
+    <td><ol>
+<li>Aluno acessa a página de gerência de inscrições</li>
+<li>Sistema exibe turmas nas quais o aluno pode se cadastrar</li>
+<li>Aluno solicita a inscrição em uma turma cadastrada</li>
+<li>Sistema solicita confirmação de inscrição</li>
+<li>Aluno confirma a solicitação [A1]</li>
+<li>Sistema exibe mensagem de confirmação de solicitação</li>
+<li>Sistema retorna a página de gerência de inscrições</li>
+</ol></td>
   </tr>
   <tr>
     <td>Fluxos Alternativos</td>
-    <td>A1 - <Aluno não confirma a solicitação>
-Segue para o estágio 7 do fluxo principal</td>
+    <td>A1 - Aluno não confirma a solicitação<ol>
+<li>Segue para o estágio 7 do fluxo principal</li></ol></td>
   </tr>
   <tr>
     <td>Fluxo de Exceção</td>
@@ -411,7 +406,7 @@ O sistema notificará ao aluno quando a situação de seu pedido de inscrição 
 </table>
 
 
-    10. **Caso de Uso UC10 – Visualização de notas obtidas**
+    10. Caso de Uso UC10 – Visualização de notas obtidas
 
 <table>
   <tr>
@@ -428,9 +423,9 @@ O sistema notificará ao aluno quando a situação de seu pedido de inscrição 
   </tr>
   <tr>
     <td>Fluxo Principal</td>
-    <td>
-Aluno acessa a página de gerência de notas
-Sistema exibe notas que o aluno obteve, e turmas vinculadas
+    <td><ol>
+<li>Aluno acessa a página de gerência de notas</li>
+<li>Sistema exibe notas que o aluno obteve, e turmas vinculadas</li></ol>
 </td>
   </tr>
   <tr>
@@ -439,8 +434,8 @@ Sistema exibe notas que o aluno obteve, e turmas vinculadas
   </tr>
   <tr>
     <td>Fluxo de Exceção</td>
-    <td>E1 - <Aluno não possui notas cadastradas>
-Sistema exibe aviso sinalizando que não há notas cadastradas
+    <td>E1 - Aluno não possui notas cadastradas<ol>
+<li>Sistema exibe aviso sinalizando que não há notas cadastradas</li></ol>
 </td>
   </tr>
   <tr>
@@ -474,11 +469,10 @@ Sistema exibe aviso sinalizando que não há notas cadastradas
 
 4. **Apêndice**
 
-    11. **Código PlantUML do diagrama de casos de uso.**
+    4.1 Código PlantUML do diagrama de casos de uso.
 
-<table>
-  <tr>
-    <td>/’Para gerar, basta colar todo o código em https://www.planttext.com/ ‘/
+```plantuml
+/’Para gerar, basta colar todo o código em https://www.planttext.com/ ‘/
 
 @startuml
 
@@ -524,10 +518,6 @@ left to right direction
 }
 
 @enduml
-</td>
-  </tr>
-</table>
+```
 
-
-****
 
