@@ -66,6 +66,10 @@ As motivações para elaborar um plano com essas métricas foram:
     <td>Taxa de Dívida Técnica</td>
   </tr>
   <tr>
+    <td>Mnemônico</td>
+    <td>TDT</td>
+  </tr>
+  <tr>
     <td>Descrição</td>
     <td>Quantifica a dívida técnica carregada entre duas iterações.</td>
   </tr>
@@ -85,6 +89,10 @@ As motivações para elaborar um plano com essas métricas foram:
     <td>Taxa de Acerto na Estimativa das Tarefas</td>
   </tr>
   <tr>
+    <td>Mnemônico</td>
+    <td>TAET</td>
+  </tr>
+  <tr>
     <td>Descrição</td>
     <td>Indica o grau de adequação da estimativa de tempo atribuída às tarefas do projeto.</td>
   </tr>
@@ -102,6 +110,10 @@ As motivações para elaborar um plano com essas métricas foram:
   <tr>
     <td>Nome</td>
     <td>Taxa de Cumprimento dos Requisitos</td>
+  </tr>
+  <tr>
+    <td>Mnemônico</td>
+    <td>TCR</td>
   </tr>
   <tr>
     <td>Descrição</td>
