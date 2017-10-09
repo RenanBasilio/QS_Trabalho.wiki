@@ -1,5 +1,23 @@
 # Plano de Medição Organizacional
 
+#### Conteúdo
+1. [Escopo](#1-Escopo)  
+1.1 [Contexto Organizacional](#1.1-contexto-organizacional)  
+1.2 [Problemas](#1.2-problemas)  
+1.3 [Motivação](#1.3-motivação)  
+1.4 [Glossário de Termos](#1.4-glossário-de-termos)  
+2. [Plano GQ(I)M](#2-Plano-GQ(I)M)  
+2.1 [Modelo GQ(I)M](#2.1-modelo-gq(i)m)  
+2.2 [Definição Operacional de Indicadores](#2.2-definição-operacional-de-indicadores-e-respectivas-medidas)  
+3. [Recursos](#3-Recursos)  
+3.1 [Perfil do Recurso Humano](#3.1-perfil-do-recurso-humano)  
+3.2 [Infra-estrutura](#3.2-infra-estrutura)  
+4. [Riscos](#4-Riscos)  
+4.1 [Pressupostos](#4.1-pressupostos)  
+4.2 [Gestão de Riscos](#4.2-gestão-de-riscos)  
+4.3 [Avaliação](#4.3-avaliação)  
+5. [Referências](#5-Referências)
+
 ## 1. Escopo
 
 ### 1.1. Contexto Organizacional
@@ -29,6 +47,8 @@ As motivações para elaborar um plano com essas métricas foram:
 
 ### 1.4. Glossário de Termos
 
+[Topo](#Plano-de-Medição-Organizacional)
+
 ## 2. Plano GQ(I)M
 
 ### 2.1. Modelo GQ(I)M
@@ -56,6 +76,9 @@ As motivações para elaborar um plano com essas métricas foram:
 
 ### 2.2. Definição operacional de indicadores e respectivas medidas
 
+
+#### Taxa de Dívida Técnica
+
 <table>
   <tr>
     <td><strong>Característica</strong></td>
@@ -82,15 +105,14 @@ As motivações para elaborar um plano com essas métricas foram:
     <td>Razão entre o número de tarefas não cumpridas e a quantidade total de tarefas alocadas para a iteração.</td>
   </tr>
 </table>
+<br>
+
+#### Taxa de Acerto na Estimativa de Tempo das Tarefas
 
 <table>
   <tr>
     <td><strong>Característica</strong></td>
     <td><strong>Descrição</strong></td>
-  </tr>
-  <tr>
-    <td>Nome</td>
-    <td>Taxa de Acerto na Estimativa de Tempo das Tarefas</td>
   </tr>
   <tr>
     <td>Mnemônico</td>
@@ -109,15 +131,14 @@ As motivações para elaborar um plano com essas métricas foram:
     <td>Somatório das discrepância relativas entre o tempos estimados e os tempos levados para concluir todas as tarefas.</td>
   </tr>
 </table>
+<br>
+
+#### Taxa de Cumprimento dos Requisitos
 
 <table>
   <tr>
     <td><strong>Característica</strong></td>
     <td><strong>Descrição</strong></td>
-  </tr>
-  <tr>
-    <td>Nome</td>
-    <td>Taxa de Cumprimento dos Requisitos</td>
   </tr>
   <tr>
     <td>Mnemônico</td>
@@ -137,11 +158,15 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
 </table>
 
+[Topo](#Plano-de-Medição-Organizacional)
+
 ## 3. Recursos
 
 ### 3.1. Perfil do Recurso Humano
 
 ### 3.2. Infra-estrutura
+
+[Topo](#Plano-de-Medição-Organizacional)
 
 ## 4. Riscos
 
@@ -151,6 +176,10 @@ As motivações para elaborar um plano com essas métricas foram:
 
 ### 4.3 Avaliação
 
-## Referências
+[Topo](#Plano-de-Medição-Organizacional)
+
+## 5. Referências
 
 * Raquel Aparecida Pegoraro, Métricas de Avaliação para Abordagens Ágeis em Processos de Software - Tese de Doutorado - Escola de Engenharia da UFRGS, Programa de Pós-Graduação em Engenharia de Produção - Porto Alegre, 2014
+
+[Topo](#Plano-de-Medição-Organizacional)
