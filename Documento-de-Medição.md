@@ -8,6 +8,8 @@ O tema proposto para o trabalho é um sistema que permita a gerência de discipl
 
 ### 1.2. Problemas
 
+
+
 ### 1.3. Motivação
 
 ### 1.4. Glossário de Termos
