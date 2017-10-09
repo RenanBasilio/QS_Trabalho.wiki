@@ -45,7 +45,7 @@ As motivações para elaborar um plano com essas métricas foram:
                 - Métrica: Taxa de Dívida Técnica
 
             - Questão 2: As estimativas de tempo dadas às tarefas foram adequadas ao processo de desenvolvimento?
-                - Métrica: Taxa de Acerto na Estimativa das Tarefas
+                - Métrica: Taxa de Acerto na Estimativa de Tempo das Tarefas
 
             - Questão 3: Quantos requisitos foram atendidos?
                 - Métrica: Taxa de Cumprimento dos Requisitos
@@ -74,6 +74,10 @@ As motivações para elaborar um plano com essas métricas foram:
     <td>Quantifica a dívida técnica carregada entre duas iterações.</td>
   </tr>
   <tr>
+    <td>Questão a ser respondida</td>
+    <td>Quanta dívida técnica foi gerada ao final de uma iteração?</td>
+  </tr>
+  <tr>
     <td>Procedimento de Cálculo</td>
     <td>Razão entre o número de tarefas não cumpridas e a quantidade total de tarefas alocadas para a iteração.</td>
   </tr>
@@ -86,15 +90,19 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Nome</td>
-    <td>Taxa de Acerto na Estimativa das Tarefas</td>
+    <td>Taxa de Acerto na Estimativa de Tempo das Tarefas</td>
   </tr>
   <tr>
     <td>Mnemônico</td>
-    <td>TAET</td>
+    <td>TAETT</td>
   </tr>
   <tr>
     <td>Descrição</td>
     <td>Indica o grau de adequação da estimativa de tempo atribuída às tarefas do projeto.</td>
+  </tr>
+  <tr>
+    <td>Questão a ser respondida</td>
+    <td>As estimativas de tempo dadas às tarefas foram adequadas ao processo de desenvolvimento?</td>
   </tr>
   <tr>
     <td>Procedimento de Cálculo</td>
@@ -118,6 +126,10 @@ As motivações para elaborar um plano com essas métricas foram:
   <tr>
     <td>Descrição</td>
     <td>Indica o grau de adequação do projeto aos requisitos definidos no documento.</td>
+  </tr>
+  <tr>
+    <td>Questão a ser respondida</td>
+    <td>Quantos requisitos foram atendidos?</td>
   </tr>
   <tr>
     <td>Procedimento de Cálculo</td>
