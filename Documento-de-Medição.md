@@ -1,22 +1,22 @@
 # Plano de Medição Organizacional
 
 #### Conteúdo
-1. [Escopo](#1-Escopo)  
-1.1 [Contexto Organizacional](#1.1-contexto-organizacional)  
-1.2 [Problemas](#1.2-problemas)  
-1.3 [Motivação](#1.3-motivação)  
-1.4 [Glossário de Termos](#1.4-glossário-de-termos)  
-2. [Plano GQ(I)M](#2-Plano-GQ(I)M)  
-2.1 [Modelo GQ(I)M](#2.1-modelo-gq(i)m)  
-2.2 [Definição Operacional de Indicadores](#2.2-definição-operacional-de-indicadores-e-respectivas-medidas)  
-3. [Recursos](#3-Recursos)  
-3.1 [Perfil do Recurso Humano](#3.1-perfil-do-recurso-humano)  
-3.2 [Infra-estrutura](#3.2-infra-estrutura)  
-4. [Riscos](#4-Riscos)  
-4.1 [Pressupostos](#4.1-pressupostos)  
-4.2 [Gestão de Riscos](#4.2-gestão-de-riscos)  
-4.3 [Avaliação](#4.3-avaliação)  
-5. [Referências](#5-Referências)
+1. [Escopo](#1-escopo)  
+1.1 [Contexto Organizacional](#11-contexto-organizacional)  
+1.2 [Problemas](#12-problemas)  
+1.3 [Motivação](#13-motivação)  
+1.4 [Glossário de Termos](#14-glossário-de-termos)  
+2. [Plano GQ(I)M](#2-plano-gqim)  
+2.1 [Modelo GQ(I)M](#2.1-modelo-gqim)  
+2.2 [Definição Operacional de Indicadores](#22-definição-operacional-de-indicadores-e-respectivas-medidas)  
+3. [Recursos](#3-recursos)  
+3.1 [Perfil do Recurso Humano](#31-perfil-do-recurso-humano)  
+3.2 [Infra-estrutura](#32-infra-estrutura)  
+4. [Riscos](#4-riscos)  
+4.1 [Pressupostos](#41-pressupostos)  
+4.2 [Gestão de Riscos](#42-gestão-de-riscos)  
+4.3 [Avaliação](#43-avaliação)  
+5. [Referências](#5-referências)
 
 ## 1. Escopo
 
@@ -47,7 +47,7 @@ As motivações para elaborar um plano com essas métricas foram:
 
 ### 1.4. Glossário de Termos
 
-[Topo](#Plano-de-Medição-Organizacional)
+[Topo](#plano-de-medição-organizacional)
 
 ## 2. Plano GQ(I)M
 
@@ -158,7 +158,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
 </table>
 
-[Topo](#Plano-de-Medição-Organizacional)
+[Topo](#plano-de-medição-organizacional)
 
 ## 3. Recursos
 
@@ -176,10 +176,10 @@ As motivações para elaborar um plano com essas métricas foram:
 
 ### 4.3 Avaliação
 
-[Topo](#Plano-de-Medição-Organizacional)
+[Topo](#plano-de-medição-organizacional)
 
 ## 5. Referências
 
 * Raquel Aparecida Pegoraro, Métricas de Avaliação para Abordagens Ágeis em Processos de Software - Tese de Doutorado - Escola de Engenharia da UFRGS, Programa de Pós-Graduação em Engenharia de Produção - Porto Alegre, 2014
 
-[Topo](#Plano-de-Medição-Organizacional)
+[Topo](#plano-de-medição-organizacional)
