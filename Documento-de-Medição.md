@@ -33,6 +33,10 @@ As motivações para elaborar um plano com essas métricas foram:
 
 ### 2.1. Modelo GQ(I)M
 
+#### Objetivo: Obter nota 10 na disciplina até 12/2017
+
+##### Oi
+
 ### 2.2. Definição operacional de indicadores e respectivas medidas
 
 ## 3. Recursos
