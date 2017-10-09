@@ -35,9 +35,21 @@ As motivações para elaborar um plano com essas métricas foram:
 
 - Objetivo 1: Obter nota 10 na disciplina até 12/2017
 
-    - Objetivo 1.1: 
+    - Objetivo 1.1: Entregar Projeto
 
-##### Oi
+        - Objetivo 1.1.1: Elaborar Artefatos
+
+            - Objetivo 1.1.1.1: Elaborar Documentos de Descrição do Sistema (Casos de Uso, Requisitos e Diagrama de Classes)
+
+            - Objetivo 1.1.1.2: Elaborar Plano de Medição
+
+                - Objetivo 1.1.1.2.1: Elaborar Objetivos, Métricas e Indicadores
+
+        - Objetivo 1.1.2: Codificação/Implementação dos Requisitos
+
+    - Objetivo 1.2: Assimilar conteúdo teórico
+
+    - Objetivo 1.3: Fazer a prova do dia 16/10
 
 ### 2.2. Definição operacional de indicadores e respectivas medidas
 
