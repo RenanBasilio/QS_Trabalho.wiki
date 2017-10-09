@@ -67,8 +67,8 @@ As motivações para elaborar um plano com essas métricas foram:
 
 <table>
   <tr>
-    <td>**Característica**</td>
-    <td>**Descrição**</td>
+    <td><strong>Característica</strong></td>
+    <td><strong>Descrição</strong></td>
   </tr>
   <tr>
     <td>Nome</td>
@@ -86,8 +86,8 @@ As motivações para elaborar um plano com essas métricas foram:
 
 <table>
   <tr>
-    <td>**Característica**</td>
-    <td>**Descrição**</td>
+    <td><strong>Característica</strong></td>
+    <td><strong>Descrição</strong></td>
   </tr>
   <tr>
     <td>Nome</td>
@@ -105,8 +105,8 @@ As motivações para elaborar um plano com essas métricas foram:
 
 <table>
   <tr>
-    <td>**Característica**</td>
-    <td>**Descrição**</td>
+    <td><strong>Característica</strong></td>
+    <td><strong>Descrição</strong></td>
   </tr>
   <tr>
     <td>Nome</td>
