@@ -34,29 +34,20 @@ As motivações para elaborar um plano com essas métricas foram:
 ### 2.1. Modelo GQ(I)M
 
 - Objetivo 1: Obter nota 10 na disciplina até 12/2017
-
     - Objetivo 1.1: Entregar Projeto
-
         - Objetivo 1.1.1: Elaborar Artefatos
-
             - Objetivo 1.1.1.1: Elaborar Documentos de Descrição do Sistema (Casos de Uso, Requisitos e Diagrama de Classes)
-
             - Objetivo 1.1.1.2: Elaborar Plano de Medição
-
                 - Objetivo 1.1.1.2.1: Elaborar Objetivos, Métricas e Indicadores
 
         - Objetivo 1.1.2: Desenvolvimento
-
             - Questão 1: Quanta dívida técnica foi gerada ao final de uma iteração?
-
                 - Métrica: Taxa de Dívida Técnica
 
             - Questão 2: As estimativas de tempo dadas às tarefas foram adequadas ao processo de desenvolvimento?
-
                 - Métrica: Taxa de Acerto na Estimativa das Tarefas
 
             - Questão 3: Quantos requisitos foram atendidos?
-
                 - Métrica: Taxa de Cumprimento dos Requisitos
 
     - Objetivo 1.2: Assimilar conteúdo teórico
