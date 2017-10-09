@@ -65,6 +65,63 @@ As motivações para elaborar um plano com essas métricas foram:
 
 ### 2.2. Definição operacional de indicadores e respectivas medidas
 
+<table>
+  <tr>
+    <td>**Característica**</td>
+    <td>**Descrição**</td>
+  </tr>
+  <tr>
+    <td>Nome</td>
+    <td>Taxa de Dívida Técnica</td>
+  </tr>
+  <tr>
+    <td>Descrição</td>
+    <td>Quantifica a dívida técnica carregada entre duas iterações.</td>
+  </tr>
+  <tr>
+    <td>Procedimento de Cálculo</td>
+    <td>Razão entre o número de tarefas não cumpridas e a quantidade total de tarefas alocadas para a iteração.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>**Característica**</td>
+    <td>**Descrição**</td>
+  </tr>
+  <tr>
+    <td>Nome</td>
+    <td>Taxa de Acerto na Estimativa das Tarefas</td>
+  </tr>
+  <tr>
+    <td>Descrição</td>
+    <td>Indica o grau de adequação da estimativa de tempo atribuída às tarefas do projeto.</td>
+  </tr>
+  <tr>
+    <td>Procedimento de Cálculo</td>
+    <td>Somatório das discrepância relativas entre o tempos estimados e os tempos levados para concluir todas as tarefas.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>**Característica**</td>
+    <td>**Descrição**</td>
+  </tr>
+  <tr>
+    <td>Nome</td>
+    <td>Taxa de Cumprimento dos Requisitos</td>
+  </tr>
+  <tr>
+    <td>Descrição</td>
+    <td>Indica o grau de adequação do projeto aos requisitos definidos no documento.</td>
+  </tr>
+  <tr>
+    <td>Procedimento de Cálculo</td>
+    <td>Razão entre a quantidade de requisitos cumpridos e a quantidade total de requisitos.</td>
+  </tr>
+</table>
+
 ## 3. Recursos
 
 ### 3.1. Perfil do Recurso Humano
