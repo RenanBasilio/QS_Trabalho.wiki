@@ -56,7 +56,7 @@ As motivações para elaborar um plano com essas métricas foram:
 - Objetivo 1: Obter nota 10 na disciplina até 12/2017
     - Objetivo 1.1: Executar projeto conforme processo
         - Objetivo 1.1.1: Caracterizar quantidade de tarefas sem relação com atividades do processo
-            - Questão 1: Como medir quantas tarefas do projeto não possuem relação com atividades do processo?
+            - Questão 1: Quantas tarefas do projeto não possuem relação com atividades do processo?
                 - Indicador 1: Quantidade de Tarefas sem Relação com Processo
 
         - Objetivo 1.1.2: Caracterizar quantidade de atividades do processo sem relação com tarefas
@@ -84,6 +84,82 @@ As motivações para elaborar um plano com essas métricas foram:
                 - Indicador 6: Pontos de Tarefas Realizadas
 
 ### 2.2. Definição operacional de indicadores e respectivas medidas
+
+#### Indicador 1: Quantidade de Tarefas Sem Relação com Processo
+
+<table>
+  <tr>
+    <td><strong>Característica</strong></td>
+    <td><strong>Descrição</strong></td>
+  </tr>
+  <tr>
+    <td>Mnemônico</td>
+    <td>QTSRP</td>
+  </tr>
+  <tr>
+    <td>Definição</td>
+    <td>Quantidade de tarefas do projeto que não possuem relação com as atividades definidas no processo Scrub, que deve-se seguir para esse projeto.</td>
+  </tr>
+  <tr>
+    <td>Objetivos</td>
+    <td>1.1.1: Caracterizar quantidade de tarefas sem relação com atividades do processo</td>
+  </tr>
+  <tr>
+    <td>Questões</td>
+    <td>1: Quantas tarefas do projeto não possuem relação com atividades do processo?</td>
+  </tr>
+  <tr>
+    <td>Entidades Mensuráveis</td>
+    <td>Quantidade de tarefas do projeto que não possuem relação com as atividades definidas no processo Scrub.</td>
+  </tr>
+  <tr>
+    <td>Unidade de Medida</td>
+    <td>Tarefas</td>
+  </tr>
+  <tr>
+    <td>Intervalo de dados</td>
+    <td>0 até a quantidade de tarefas do projeto</td>
+  </tr>
+  <tr>
+    <td>Tipo de Escala</td>
+    <td>Razão</td>
+  </tr>
+  <tr>
+    <td>Valores da Escala</td>
+    <td>Números inteiros</td>
+  </tr>
+  <tr>
+    <td>Função de Medição</td>
+    <td>QTSRP = quantidade de tarefas do projeto que não possuem relação com as atividades definidas no processo</td>
+  </tr>
+  <tr>
+    <td>Momento de Medição</td>
+    <td>Final do projeto</td>
+  </tr>
+  <tr>
+    <td>Procedimento de Medição</td>
+    <td>Ao final do projeto, contar quais tarefas no RedMine não possuem no campo <i>Task Def</i> uma tarefa do Scrub.</td>
+  </tr>
+  <tr>
+    <td>Ferramentas</td>
+    <td>RedMine</td>
+  </tr>
+  <tr>
+    <td>Repositório de Dados</td>
+    <td>RedMine</td>
+  </tr>
+  <tr>
+    <td>Agentes</td>
+    <td>Desenvolvedores: cálculo da métrica</td>
+  </tr>
+  <tr>
+    <td>Fonte</td>
+    <td></td>
+  </tr>
+</table>
+<br>
+
+#### Indicador 2: Quantidade de Atividades do Processo sem Relação com Tarefas
 
 #### Indicador 3: Índice de defeitos encontrados na fase de testes
 
