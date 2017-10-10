@@ -60,7 +60,7 @@ As motivações para elaborar um plano com essas métricas foram:
                 - Indicador 1: Quantidade de Tarefas sem Relação com Processo
 
         - Objetivo 1.1.2: Caracterizar quantidade de atividades do processo sem relação com tarefas
-            - Questão 2: Como determinar quantas atividades do processo não têm relação com tarefas do projeto?
+            - Questão 2: Quantas atividades do processo não têm relação com tarefas do projeto?
                 - Indicador 2: Quantidade de Atividades do Processo sem Relação com Tarefas
 
     - Objetivo 1.2: Entregar artefatos com 80% de aceitação do cliente
@@ -160,6 +160,78 @@ As motivações para elaborar um plano com essas métricas foram:
 <br>
 
 #### Indicador 2: Quantidade de Atividades do Processo sem Relação com Tarefas
+
+<table>
+  <tr>
+    <td><strong>Característica</strong></td>
+    <td><strong>Descrição</strong></td>
+  </tr>
+  <tr>
+    <td>Mnemônico</td>
+    <td>QAPSRT</td>
+  </tr>
+  <tr>
+    <td>Definição</td>
+    <td>Quantidade de atividades do processo Scrub que não possuem associação com nenhuma tarefa do projeto.</td>
+  </tr>
+  <tr>
+    <td>Objetivos</td>
+    <td>1.1.2: Caracterizar quantidade de atividades do processo sem relação com tarefas</td>
+  </tr>
+  <tr>
+    <td>Questões</td>
+    <td>2: Quantas atividades do processo não têm relação com tarefas do projeto?</td>
+  </tr>
+  <tr>
+    <td>Entidades Mensuráveis</td>
+    <td>Quantidade de tarefas do processo sem associação com tarefas do projeto.</td>
+  </tr>
+  <tr>
+    <td>Unidade de Medida</td>
+    <td>Tarefas</td>
+  </tr>
+  <tr>
+    <td>Intervalo de dados</td>
+    <td>0 até a quantidade de tarefas definidas no Scru.</td>
+  </tr>
+  <tr>
+    <td>Tipo de Escala</td>
+    <td>Razão</td>
+  </tr>
+  <tr>
+    <td>Valores da Escala</td>
+    <td>Números inteiros</td>
+  </tr>
+  <tr>
+    <td>Função de Medição</td>
+    <td>QAPSRT = quantidade de atividades do processo que não possuem relação com as tarefas do projeto</td>
+  </tr>
+  <tr>
+    <td>Momento de Medição</td>
+    <td>Final do projeto</td>
+  </tr>
+  <tr>
+    <td>Procedimento de Medição</td>
+    <td>Ao final do projeto, determinar quais atividades do Scrub possuem pelo menos uma tarefa do projeto relacionada, por observação do campo <i>Task Def</i> das tarefas no RedMine. Depois, comparar com o processo e contar quantas atividades não são contempladas.</td>
+  </tr>
+  <tr>
+    <td>Ferramentas</td>
+    <td>RedMine</td>
+  </tr>
+  <tr>
+    <td>Repositório de Dados</td>
+    <td>RedMine</td>
+  </tr>
+  <tr>
+    <td>Agentes</td>
+    <td>Desenvolvedores: cálculo da métrica</td>
+  </tr>
+  <tr>
+    <td>Fonte</td>
+    <td></td>
+  </tr>
+</table>
+<br>
 
 #### Indicador 3: Índice de defeitos encontrados na fase de testes
 
