@@ -54,25 +54,21 @@ As motivações para elaborar um plano com essas métricas foram:
 ### 2.1. Modelo GQ(I)M
 
 - Objetivo 1: Obter nota 10 na disciplina até 12/2017
-    - Objetivo 1.1: Entregar Projeto
-        - Objetivo 1.1.1: Elaborar Artefatos
-            - Objetivo 1.1.1.1: Elaborar Documentos de Descrição do Sistema (Casos de Uso, Requisitos e Diagrama de Classes)
-            - Objetivo 1.1.1.2: Elaborar Plano de Medição
-                - Objetivo 1.1.1.2.1: Elaborar Objetivos, Métricas e Indicadores
+    - Objetivo 1.1: Executar projeto conforme processo
+        - Objetivo 1.1.1: Caracterizar quantidade de tarefas sem relação com atividades do processo
 
-        - Objetivo 1.1.2: Desenvolvimento
-            - Questão 1: Quanta dívida técnica foi gerada ao final de uma iteração?
-                - Métrica: Taxa de Dívida Técnica
+        - Objetivo 1.1.2: Caracterizar quantidade de atividades do processo sem relação com tarefas
 
-            - Questão 2: As estimativas de tempo dadas às tarefas foram adequadas ao processo de desenvolvimento?
-                - Métrica: Taxa de Acerto na Estimativa de Tempo das Tarefas
+    - Objetivo 1.2: Entregar artefatos com 80% de aceitação do cliente
+        - Objetivo 1.2.1: Avaliar qualidade do artefato entregue
+            - Objetivo 1.2.1.1: Caracterizar densidade de defeitos encontrados em testes do *software*
+            - Objetivo 1.2.1.2: Caracterizar número de defeitos encontrados em revisão por artefato
 
-            - Questão 3: Quantos requisitos foram atendidos?
-                - Métrica: Taxa de Cumprimento dos Requisitos
+    - Objetivo 1.3: Entregar 100% das tarefas da iteração no prazo
+        - Objetivo 1.3.1: Caracterizar percentual de pontos de tarefas entregues no prazo
 
-    - Objetivo 1.2: Assimilar conteúdo teórico
-
-    - Objetivo 1.3: Fazer a prova do dia 16/10
+    - Objetivo 1.4: Executar de 15% a 25% das tarefas por membro da equipe
+        - Objetivo 1.4.1: Caracterizar a quantidade de pontos de tarefas realizadas por membro da equipe
 
 ### 2.2. Definição operacional de indicadores e respectivas medidas
 
