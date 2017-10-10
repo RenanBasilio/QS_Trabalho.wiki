@@ -117,7 +117,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Intervalo de dados</td>
-    <td>0 a 1</td>
+    <td>0 a 100%</td>
   </tr>
   <tr>
     <td>Tipo de Escala</td>
@@ -187,11 +187,11 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Unidade de Medida</td>
-    <td>Adimensional. A medida é percentual</td>
+    <td>Adimensional.</td>
   </tr>
   <tr>
     <td>Intervalo de dados</td>
-    <td>[0-100]%</td>
+    <td>0 a 100%</td>
   </tr>
   <tr>
     <td>Tipo de Escala</td>
