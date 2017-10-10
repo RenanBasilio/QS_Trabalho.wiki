@@ -109,8 +109,52 @@ As motivações para elaborar um plano com essas métricas foram:
     <td>5: Como determinar quantas tarefas não foram feitas de uma iteração para outra?</td>
   </tr>
   <tr>
+    <td>Entidades Mensuráveis</td>
+    <td>Tarefas de uma iteração que não foram realizadas dentro do prazo.</td>
+  </tr>
+  <tr>
+    <td>Unidade de Medida</td>
+    <td>Adimensional. A medida é percentual</td>
+  </tr>
+  <tr>
+    <td>Intervalo de dados</td>
+    <td>[0-100]%</td>
+  </tr>
+  <tr>
+    <td>Tipo de Escala</td>
+    <td>Razão</td>
+  </tr>
+  <tr>
+    <td>Valores da Escala</td>
+    <td>Números reais</td>
+  </tr>
+  <tr>
     <td>Função de Medição</td>
-    <td>Razão entre o número de tarefas não cumpridas e a quantidade total de tarefas alocadas para a iteração.</td>
+    <td>Razão entre o número de tarefas alocadas para a iteração que não foram cumpridas e a quantidade total de tarefas alocadas para a iteração.</td>
+  </tr>
+  <tr>
+    <td>Momento de Medição</td>
+    <td>Final de uma iteração.</td>
+  </tr>
+  <tr>
+    <td>Procedimento de Medição</td>
+    <td>Conferir as duas quantidades de tarefas dentro do RedMine, onde todas as tarefas do projeto estão mantidas.</td>
+  </tr>
+  <tr>
+    <td>Ferramentas</td>
+    <td>RedMine</td>
+  </tr>
+  <tr>
+    <td>Repositório de Dados</td>
+    <td>RedMine</td>
+  </tr>
+  <tr>
+    <td>Agentes</td>
+    <td>Desenvolvedores: coleta das quantidades necessárias e cálculo da métrica</td>
+  </tr>
+  <tr>
+    <td>Fonte</td>
+    <td>[1]</td>
   </tr>
 </table>
 <br>
@@ -137,6 +181,6 @@ As motivações para elaborar um plano com essas métricas foram:
 
 ## 5. Referências
 
-* Raquel Aparecida Pegoraro, Métricas de Avaliação para Abordagens Ágeis em Processos de Software - Tese de Doutorado - Escola de Engenharia da UFRGS, Programa de Pós-Graduação em Engenharia de Produção - Porto Alegre, 2014
+[1] Raquel Aparecida Pegoraro, Métricas de Avaliação para Abordagens Ágeis em Processos de Software - Tese de Doutorado - Escola de Engenharia da UFRGS, Programa de Pós-Graduação em Engenharia de Produção - Porto Alegre, 2014
 
 [Topo](#plano-de-medição-organizacional)
