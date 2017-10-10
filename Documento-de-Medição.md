@@ -57,29 +57,30 @@ As motivações para elaborar um plano com essas métricas foram:
     - Objetivo 1.1: Executar projeto conforme processo
         - Objetivo 1.1.1: Caracterizar quantidade de tarefas sem relação com atividades do processo
             - Questão 1: Como medir quantas tarefas do projeto não possuem relação com atividades do processo?
-                - Indicador 1: Taxa de Tarefas sem Relação com Processo
+                - Indicador 1: Quantidade de Tarefas sem Relação com Processo
+
         - Objetivo 1.1.2: Caracterizar quantidade de atividades do processo sem relação com tarefas
             - Questão 2: Como determinar quantas atividades do processo não têm relação com tarefas do projeto?
-                - Indicador 2: Taxa de Atividades do Processo sem Relação com Tarefas
+                - Indicador 2: Quantidade de Atividades do Processo sem Relação com Tarefas
 
     - Objetivo 1.2: Entregar artefatos com 80% de aceitação do cliente
         - Objetivo 1.2.1: Avaliar qualidade do artefato entregue
             - Objetivo 1.2.1.1: Caracterizar densidade de defeitos encontrados em testes do *software*
-                - Questão 3: Como determinar quantos defeitos foram encontrados nos testes?
+                - Questão 3: Quantos defeitos foram encontrados nos testes?
                     - Indicador 3: Índice de defeitos encontrados na fase de testes
 
             - Objetivo 1.2.1.2: Caracterizar número de defeitos encontrados em revisão por artefato
                 - Questão 4: Quantos defeitos foram encontrados nas revisões dos artefatos?
-                    - Indicador 4: Densidade de Defeitos encontrados em Revisões
+                    - Indicador 4: Índice de Defeitos encontrados em Revisões
 
     - Objetivo 1.3: Entregar 100% das tarefas da iteração no prazo
         - Objetivo 1.3.1: Caracterizar percentual de pontos de tarefas entregues no prazo
-            - Questão 5: Como determinar quantas tarefas não foram feitas de uma iteração para outra?
+            - Questão 5: Quantas tarefas não foram feitas de uma iteração para outra?
                 - Indicador 5: Taxa de Dívida Técnica
 
     - Objetivo 1.4: Executar de 15% a 25% das tarefas por membro da equipe
         - Objetivo 1.4.1: Caracterizar a quantidade de pontos de tarefas realizadas por membro da equipe
-            - Questão 6: Como determinar quantos defeitos foram encontrados nos testes?
+            - Questão 6: Qual fração das tarefas do projeto cada membro executou:
                 - Indicador 6: Pontos de Tarefas Realizadas
 
 ### 2.2. Definição operacional de indicadores e respectivas medidas
@@ -101,11 +102,11 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Objetivos</td>
-    <td>1.2.1.1: Caracterizar densidade de defeitos encontrados em testes do *software*</td>
+    <td>1.2.1.1: Caracterizar densidade de defeitos encontrados em testes do <i>software</i></td>
   </tr>
   <tr>
     <td>Questões</td>
-    <td>3: Como determinar quantos defeitos foram encontrados nos testes?</td>
+    <td>3: Quantos defeitos foram encontrados nos testes?</td>
   </tr>
   <tr>
     <td>Entidades Mensuráveis</td>
@@ -179,7 +180,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Questões</td>
-    <td>5: Como determinar quantas tarefas não foram feitas de uma iteração para outra?</td>
+    <td>5: Quantas tarefas não foram feitas de uma iteração para outra?</td>
   </tr>
   <tr>
     <td>Entidades Mensuráveis</td>
