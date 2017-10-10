@@ -93,10 +93,6 @@ As motivações para elaborar um plano com essas métricas foram:
     <td><strong>Descrição</strong></td>
   </tr>
   <tr>
-    <td>Nome</td>
-    <td>Taxa de Dívida Técnica</td>
-  </tr>
-  <tr>
     <td>Mnemônico</td>
     <td>TDT</td>
   </tr>
