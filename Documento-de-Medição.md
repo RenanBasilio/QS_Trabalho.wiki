@@ -66,7 +66,7 @@ As motivações para elaborar um plano com essas métricas foram:
         - Objetivo 1.2.1: Avaliar qualidade do artefato entregue
             - Objetivo 1.2.1.1: Caracterizar densidade de defeitos encontrados em testes do *software*
                 - Questão 3: Como determinar quantos defeitos foram encontrados nos testes?
-                    - Indicador 3: Densidade de Defeitos encontrados em Testes
+                    - Indicador 3: Índice de defeitos encontrados na fase de testes
 
             - Objetivo 1.2.1.2: Caracterizar número de defeitos encontrados em revisão por artefato
                 - Questão 4: Quantos defeitos foram encontrados nas revisões dos artefatos?
@@ -84,8 +84,81 @@ As motivações para elaborar um plano com essas métricas foram:
 
 ### 2.2. Definição operacional de indicadores e respectivas medidas
 
+#### Indicador 3: Índice de defeitos encontrados na fase de testes
 
-#### Taxa de Dívida Técnica
+<table>
+  <tr>
+    <td><strong>Característica</strong></td>
+    <td><strong>Descrição</strong></td>
+  </tr>
+  <tr>
+    <td>Mnemônico</td>
+    <td>In_Dfi (i corresponde ao número da iteração)</td>
+  </tr>
+  <tr>
+    <td>Definição</td>
+    <td>Razão entre o número de testes nos quais foram encontrados defeitos e o número de testes realizados na iteração</td>
+  </tr>
+  <tr>
+    <td>Objetivos</td>
+    <td>1.2.1.1: Caracterizar densidade de defeitos encontrados em testes do *software*</td>
+  </tr>
+  <tr>
+    <td>Questões</td>
+    <td>3: Como determinar quantos defeitos foram encontrados nos testes?</td>
+  </tr>
+  <tr>
+    <td>Entidades Mensuráveis</td>
+    <td>Número de testes nos quais foram encontrados defeitos e número de testes realizados na iteração.</td>
+  </tr>
+  <tr>
+    <td>Unidade de Medida</td>
+    <td>Adimensional.</td>
+  </tr>
+  <tr>
+    <td>Intervalo de dados</td>
+    <td>0 a 1</td>
+  </tr>
+  <tr>
+    <td>Tipo de Escala</td>
+    <td>Razão</td>
+  </tr>
+  <tr>
+    <td>Valores da Escala</td>
+    <td>Números reais</td>
+  </tr>
+  <tr>
+    <td>Função de Medição</td>
+    <td>In_Dfi = TST_Dfi / TSTi, onde TST_Dfi é a quantidade de testes com defeitos e TSTi é a quantidade de testes realizados em uma iteração i.</td>
+  </tr>
+  <tr>
+    <td>Momento de Medição</td>
+    <td>Final de uma iteração.</td>
+  </tr>
+  <tr>
+    <td>Procedimento de Medição</td>
+    <td>Ao executar os casos de teste, registrar o total de casos executados e a quantidade de testes que falharam.</td>
+  </tr>
+  <tr>
+    <td>Ferramentas</td>
+    <td>Casos de teste, Selenium IDE</td>
+  </tr>
+  <tr>
+    <td>Repositório de Dados</td>
+    <td>Casos de teste</td>
+  </tr>
+  <tr>
+    <td>Agentes</td>
+    <td>Desenvolvedores: execução dos casos e coleta das medidas</td>
+  </tr>
+  <tr>
+    <td>Fonte</td>
+    <td>[1]</td>
+  </tr>
+</table>
+<br>
+
+#### Indicador 5: Taxa de Dívida Técnica
 
 <table>
   <tr>
