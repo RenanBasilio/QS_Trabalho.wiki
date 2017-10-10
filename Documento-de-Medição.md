@@ -97,70 +97,23 @@ As motivações para elaborar um plano com essas métricas foram:
     <td>TDT</td>
   </tr>
   <tr>
-    <td>Descrição</td>
+    <td>Definição</td>
     <td>Quantifica a dívida técnica carregada entre duas iterações.</td>
   </tr>
   <tr>
-    <td>Questão a ser respondida</td>
-    <td>Quanta dívida técnica foi gerada ao final de uma iteração?</td>
+    <td>Objetivos</td>
+    <td>1.3.1: Caracterizar percentual de pontos de tarefas entregues no prazo</td>
   </tr>
   <tr>
-    <td>Procedimento de Cálculo</td>
+    <td>Questões</td>
+    <td>5: Como determinar quantas tarefas não foram feitas de uma iteração para outra?</td>
+  </tr>
+  <tr>
+    <td>Função de Medição</td>
     <td>Razão entre o número de tarefas não cumpridas e a quantidade total de tarefas alocadas para a iteração.</td>
   </tr>
 </table>
 <br>
-
-#### Taxa de Acerto na Estimativa de Tempo das Tarefas
-
-<table>
-  <tr>
-    <td><strong>Característica</strong></td>
-    <td><strong>Descrição</strong></td>
-  </tr>
-  <tr>
-    <td>Mnemônico</td>
-    <td>TAETT</td>
-  </tr>
-  <tr>
-    <td>Descrição</td>
-    <td>Indica o grau de adequação da estimativa de tempo atribuída às tarefas do projeto.</td>
-  </tr>
-  <tr>
-    <td>Questão a ser respondida</td>
-    <td>As estimativas de tempo dadas às tarefas foram adequadas ao processo de desenvolvimento?</td>
-  </tr>
-  <tr>
-    <td>Procedimento de Cálculo</td>
-    <td>Somatório das discrepância relativas entre o tempos estimados e os tempos levados para concluir todas as tarefas.</td>
-  </tr>
-</table>
-<br>
-
-#### Taxa de Cumprimento dos Requisitos
-
-<table>
-  <tr>
-    <td><strong>Característica</strong></td>
-    <td><strong>Descrição</strong></td>
-  </tr>
-  <tr>
-    <td>Mnemônico</td>
-    <td>TCR</td>
-  </tr>
-  <tr>
-    <td>Descrição</td>
-    <td>Indica o grau de adequação do projeto aos requisitos definidos no documento.</td>
-  </tr>
-  <tr>
-    <td>Questão a ser respondida</td>
-    <td>Quantos requisitos foram atendidos?</td>
-  </tr>
-  <tr>
-    <td>Procedimento de Cálculo</td>
-    <td>Razão entre a quantidade de requisitos cumpridos e a quantidade total de requisitos.</td>
-  </tr>
-</table>
 
 [Topo](#plano-de-medição-organizacional)
 
