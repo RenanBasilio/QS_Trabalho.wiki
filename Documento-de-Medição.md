@@ -69,9 +69,9 @@ As motivações para elaborar um plano com essas métricas foram:
                 - Questão 3: Quantos defeitos foram encontrados nos testes?
                     - Indicador 3: Índice de defeitos encontrados na fase de testes
 
-            - Objetivo 1.2.1.2: Caracterizar número de defeitos encontrados em revisão dos artefatos
-                - Questão 4: Quantos defeitos foram encontrados nas revisões dos artefatos?
-                    - Indicador 4: Índice de Defeitos encontrados em Revisões
+            - Objetivo 1.2.1.2: Caracterizar número de requisitos atendidos em uma iteração
+                - Questão 4: Quantos requisitos foram atendidos em uma iteração?
+                    - Indicador 4: Grau de atendimento aos requisitos funcionais
 
     - Objetivo 1.3: Entregar 100% das tarefas da iteração no prazo
         - Objetivo 1.3.1: Caracterizar percentual de pontos de tarefas entregues no prazo
@@ -192,7 +192,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Intervalo de dados</td>
-    <td>0 até a quantidade de tarefas definidas no Scru.</td>
+    <td>0 até a quantidade de tarefas definidas no Scrub.</td>
   </tr>
   <tr>
     <td>Tipo de Escala</td>
@@ -278,7 +278,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Função de Medição</td>
-    <td>In_Dfi = TST_Dfi / TSTi, onde TST_Dfi é a quantidade de testes com defeitos e TSTi é a quantidade de testes realizados em uma iteração i.</td>
+    <td>In_Dfi = 100 * (TST_Dfi / TSTi), onde TST_Dfi é a quantidade de testes com defeitos e TSTi é a quantidade de testes realizados em uma iteração i.</td>
   </tr>
   <tr>
     <td>Momento de Medição</td>
@@ -307,7 +307,7 @@ As motivações para elaborar um plano com essas métricas foram:
 </table>
 <br>
 
-#### Indicador 4: Índice de defeitos encontrados em revisões
+#### Indicador 4: Grau de atendimento aos requisitos funcionais
 
 <table>
   <tr>
@@ -316,23 +316,23 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Mnemônico</td>
-    <td>In_DfRi (i corresponde ao número da iteração)</td>
+    <td>G_RFi (i corresponde ao número da iteração)</td>
   </tr>
   <tr>
     <td>Definição</td>
-    <td>Razão entre o número de requisitos nos quais foram encontrados defeitos e o número de testes realizados na iteração</td>
+    <td>Razão entre o número de requisitos funcionais que foram atendidos e o número total de requisitos funcionais.</td>
   </tr>
   <tr>
     <td>Objetivos</td>
-    <td>1.2.1.2: Caracterizar número de defeitos encontrados em revisão dos artefatos</td>
+    <td>1.2.1.2: Caracterizar número de requisitos atendidos em uma iteração</td>
   </tr>
   <tr>
     <td>Questões</td>
-    <td>4: Quantos defeitos foram encontrados nas revisões dos artefatos?</td>
+    <td>4: Quantos requisitos foram atendidos em uma iteração?</td>
   </tr>
   <tr>
     <td>Entidades Mensuráveis</td>
-    <td>Número de testes nos quais foram encontrados defeitos e número de testes realizados na iteração.</td>
+    <td>Número de requisitos funcionais que foram atendidos e número total de requisitos funcionais.</td>
   </tr>
   <tr>
     <td>Unidade de Medida</td>
@@ -352,7 +352,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Função de Medição</td>
-    <td>In_Dfi = TST_Dfi / TSTi, onde TST_Dfi é a quantidade de testes com defeitos e TSTi é a quantidade de testes realizados em uma iteração i.</td>
+    <td>G_RFi = 100 * (RF_ati / RFi), onde RF_ati é a quantidade de requisitos funcionais atendidos na iteração i e RFi é o total de requisitos funcionais na iteração i.</td>
   </tr>
   <tr>
     <td>Momento de Medição</td>
@@ -360,23 +360,23 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Procedimento de Medição</td>
-    <td>Ao executar os casos de teste, registrar o total de casos executados e a quantidade de testes que falharam.</td>
+    <td>Ao final de uma iteração, inspecionar o documento de requisitos e verificar quantos requisitos funcionais são atendidos pelo sistema e a quantidade total de requisitos funcionais ao final desta iteração (considera-se que é possível o documento de requisitos sofrer alterações em uma iteração posterior).</td>
   </tr>
   <tr>
     <td>Ferramentas</td>
-    <td>Casos de teste, Selenium IDE</td>
+    <td>Documento de requisitos, Sistema</td>
   </tr>
   <tr>
     <td>Repositório de Dados</td>
-    <td>Casos de teste</td>
+    <td>Documento de requisitos</td>
   </tr>
   <tr>
     <td>Agentes</td>
-    <td>Desenvolvedores: execução dos casos e coleta das medidas</td>
+    <td>Desenvolvedores ou Gerentes de Projeto: inspeção do documento, comparação com o sistema, cálculo da métrica</td>
   </tr>
   <tr>
     <td>Fonte</td>
-    <td>[1]</td>
+    <td>Adaptada da medida homônima definida em [1]</td>
   </tr>
 </table>
 <br>
@@ -390,7 +390,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Mnemônico</td>
-    <td>TDT</td>
+    <td>TDTi (i indica o número da iteração)</td>
   </tr>
   <tr>
     <td>Definição</td>
@@ -426,7 +426,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Função de Medição</td>
-    <td>Razão entre o número de tarefas alocadas para a iteração que não foram cumpridas e a quantidade total de tarefas alocadas para a iteração.</td>
+    <td>TDTi = 100 * (NTDTi/NTi), onde NTDTi é o número de tarefas em dívida técnica na iteração i e NTi é o número de tarefas da iteração i.</td>
   </tr>
   <tr>
     <td>Momento de Medição</td>
@@ -434,7 +434,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Procedimento de Medição</td>
-    <td>Conferir as duas quantidades de tarefas dentro do RedMine, onde todas as tarefas do projeto estão mantidas.</td>
+    <td>Inspecionar pelo RedMine quantas tarefas de uma iteração não foram cumpridas, e usar esse valor junto com o total de tarefas para a iteração para calcular a métrica.</td>
   </tr>
   <tr>
     <td>Ferramentas</td>
