@@ -458,8 +458,10 @@ As motivações para elaborar um plano com essas métricas foram:
 ## 3. Recursos
 
 ### 3.1. Perfil do Recurso Humano
+Os agentes envolvidos na medição não necessitam de conhecimentos especiais para calcular as métricas. Apenas necessitam de acesso aos artefatos, ao sistema e ao RedMine.
 
 ### 3.2. Infra-estrutura
+A medição das métricas propostas requer o uso do RedMine, sistema de gestão de projetos já instalado e hospedado para o projeto, e o acesso aos artefatos, hospedados na Wiki do repositório do GitHub para esse projeto.
 
 [Topo](#Plano-de-Medição-Organizacional)
 
