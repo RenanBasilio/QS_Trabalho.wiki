@@ -12,10 +12,7 @@
 3. [Recursos](#3-recursos)  
 3.1 [Perfil do Recurso Humano](#31-perfil-do-recurso-humano)  
 3.2 [Infra-estrutura](#32-infra-estrutura)  
-4. [Riscos](#4-riscos)  
-4.1 [Pressupostos](#41-pressupostos)  
-4.2 [Gestão de Riscos](#42-gestão-de-riscos)  
-4.3 [Avaliação](#43-avaliação)  
+4. [Riscos](#4-riscos)   
 5. [Referências](#5-referências)
 
 ## 1. Escopo
@@ -458,7 +455,7 @@ As motivações para elaborar um plano com essas métricas foram:
 ## 3. Recursos
 
 ### 3.1. Perfil do Recurso Humano
-Os agentes envolvidos na medição não necessitam de conhecimentos especiais para calcular as métricas. Apenas necessitam de acesso aos artefatos, ao sistema e ao RedMine.
+Os agentes envolvidos na medição não necessitam de conhecimentos especiais para calcular as métricas. Apenas necessitam de acesso aos artefatos, às tarefas definidas pelo Scrub, ao sistema desenvolvido e ao RedMine.
 
 ### 3.2. Infra-estrutura
 A medição das métricas propostas requer o uso do RedMine, sistema de gestão de projetos já instalado e hospedado para o projeto, e o acesso aos artefatos, hospedados na Wiki do repositório do GitHub para esse projeto.
@@ -467,11 +464,7 @@ A medição das métricas propostas requer o uso do RedMine, sistema de gestão 
 
 ## 4. Riscos
 
-### 4.1. Pressupostos
-
-### 4.2. Gestão de Riscos
-
-### 4.3 Avaliação
+Não foram identificados riscos que possam afetar a execução de uma medição.
 
 [Topo](#plano-de-medição-organizacional)
 
