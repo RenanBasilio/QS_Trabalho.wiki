@@ -28,24 +28,27 @@ O tema proposto para o trabalho é um sistema que permita a gerência de discipl
 
 As seguintes questões foram consideradas de interesse para se investigar em uma medição:
 
-- Ao final de uma iteração, há divida técnica (consequências de tarefas de desenvolvimento ou elaboração de artefatos incompletas ou imaturas, que se tornam problemas a serem resolvidos no futuro)?
-
-- Dificuldade de atribuir tempos de execução para cada tarefa, devido à falta de experiência da equipe com processos de desenvolvimento de *software* e com o *JHipster*.
+- Ao final de uma iteração, há divida técnica (consequência de tarefas de desenvolvimento ou elaboração de artefatos incompletas ou imaturas, que se tornam problemas a serem resolvidos no futuro)?
 
 - Quanto dos requisitos propostos no documento foi cumprido?
+
+- Qual foi a adequação do projeto ao processo Scrub, que devemos adotar?
+
+- Qual foi a adequação do Scrub ao projeto realizado?
+
+- Quantos defeitos foram encontrados na fase de testes? (Essa questão indica a qualidade do código escrito e se há necessidade de retrabalho)
 
 
 ### 1.3. Motivação
 
 As motivações para elaborar um plano com essas métricas foram:
 
-- Determinar a necessidade de retrabalho na próxima iteração do projeto;
+- Determinar a necessidade de retrabalho;
 
-- Obter mais conhecimento sobre o tempo necessário para cumprir as tarefas de desenvolvimento com essa ferramenta;
+- Quantificar a qualidade do projeto e do código;
 
-- Quantificar a qualidade do projeto com base nos requisitos propostos.
+- Determinar a adequação do Scrub ao projeto e do projeto ao Scrub
 
-### 1.4. Glossário de Termos
 
 [Topo](#plano-de-medição-organizacional)
 
@@ -77,11 +80,6 @@ As motivações para elaborar um plano com essas métricas foram:
         - Objetivo 1.3.1: Caracterizar percentual de pontos de tarefas entregues no prazo
             - Questão 5: Quantas tarefas não foram feitas de uma iteração para outra?
                 - Indicador 5: Taxa de Dívida Técnica
-
-    - Objetivo 1.4: Executar de 15% a 25% das tarefas por membro da equipe
-        - Objetivo 1.4.1: Caracterizar a quantidade de pontos de tarefas realizadas por membro da equipe
-            - Questão 6: Qual fração das tarefas do projeto cada membro executou:
-                - Indicador 6: Pontos de Tarefas Realizadas
 
 ### 2.2. Definição operacional de indicadores e respectivas medidas
 
