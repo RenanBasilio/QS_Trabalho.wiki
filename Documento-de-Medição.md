@@ -53,6 +53,8 @@ As motivações para elaborar um plano com essas métricas foram:
 
 ### 2.1. Modelo GQ(I)M
 
+[Diagrama](https://github.com/RenanBasilio/QS_Trabalho/blob/desenvolvimento/artefatos/gqim.png)
+
 - Objetivo 1: Obter nota 10 na disciplina até 12/2017
     - Objetivo 1.1: Executar projeto conforme processo
         - Objetivo 1.1.1: Caracterizar quantidade de tarefas sem relação com atividades do processo
