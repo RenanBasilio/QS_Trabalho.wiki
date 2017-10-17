@@ -151,7 +151,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Fonte</td>
-    <td></td>
+    <td>Elaborada pela equipe</td>
   </tr>
 </table>
 <br>
@@ -225,7 +225,7 @@ As motivações para elaborar um plano com essas métricas foram:
   </tr>
   <tr>
     <td>Fonte</td>
-    <td></td>
+    <td>Elaborada pela equipe</td>
   </tr>
 </table>
 <br>
