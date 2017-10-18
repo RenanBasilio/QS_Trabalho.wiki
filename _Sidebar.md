@@ -20,6 +20,7 @@
 * [[Documento de Requisitos|Documento-de-Requisitos]]
 * [[Documento de Casos de Uso|Documento-de-Casos-de-Uso]]
 * [[Documento de Medição|Documento-de-Medição]]
+* [[Planilha de Medição|https://github.com/RenanBasilio/QS_Trabalho/blob/desenvolvimento/artefatos/Planilha%20de%20Medi%C3%A7%C3%A3o%20-%20Grupo%201.xlsx]]
 
 **Documentos de Entrevista**
 
