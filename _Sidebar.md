@@ -17,6 +17,7 @@
 * [[Documento de Casos de Uso|Documento-de-Casos-de-Uso]]
 * [[Documento de Medição|Documento-de-Medição]]
 * [[Planilha de Medição|Planilha-de-Medicao.xlsx]]
+* [[Diagrama de Relacionamentos|jdl-disciplina.png]]
 
 **Documentos de Entrevista**
 
