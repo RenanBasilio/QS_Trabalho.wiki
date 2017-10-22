@@ -7,8 +7,8 @@
 
 **Planejamento**
 
-* [Release 1]()
-* [Release 2]()
+* [[Sprint 1|Plano-Projeto-1-Sprint.jpg]]
+* [[Sprint 2|Plano-Projeto-2-Sprint.jpg]]
 
 **Documentos**
 
