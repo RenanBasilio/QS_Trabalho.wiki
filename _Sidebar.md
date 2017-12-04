@@ -18,6 +18,7 @@
 * [[Documento de Medição|Documento-de-Medição]]
 * [[Planilha de Medição|Planilha-de-Medicao.xlsx]]
 * [[Diagrama de Relacionamentos|jdl-disciplina.png]]
+* [[Plano de Testes|Plano-de-Testes]]
 
 **Documentos de Entrevista**
 
